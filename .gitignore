@@ -1,0 +1,10 @@
+/target/
+*.pdb
+/out/
+
+SmoothData/
+*.exe
+.env*
+*.pfx
+*.pem
+
